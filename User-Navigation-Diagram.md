@@ -1,2 +1,2 @@
 # User Navigation Diagram
-`<img width="768" height="432" src="https://miro.com/app/live-embed/uXjVNuHAuMQ=/?moveToViewport=-2011,-1551,2838,2499&embedId=903046569317" frameborder="0" scrolling="no" allow="fullscreen; clipboard-read; clipboard-write" allowfullscreen></img>`
+![Screenshot 2024-02-11 at 4 01 39 PM](https://github.com/rodrickCode97/UNManage2/assets/116767605/c53d0ff7-63a9-45fb-a336-1b2a197f2ebd)
