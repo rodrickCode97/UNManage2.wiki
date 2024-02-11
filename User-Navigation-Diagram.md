@@ -1,3 +1,3 @@
 # User Navigation Diagram
 
-<iframe width="768" height="432" src="https://miro.com/app/live-embed/uXjVNuHAuMQ=/?moveToViewport=-1866,-1863,3561,3134&embedId=71554118904" frameborder="0" scrolling="no" allow="fullscreen; clipboard-read; clipboard-write" allowfullscreen></iframe>
+![](file:///var/folders/6b/cp8fxj8924b16kynwpqryy0m0000gn/T/TemporaryItems/NSIRD_screencaptureui_ihtAGa/Screenshot%202024-02-11%20at%204.01.55%E2%80%AFPM.png)
