@@ -1,2 +1,2 @@
 # User Navigation Diagram
-`<iframe width="768" height="432" src="https://miro.com/app/live-embed/uXjVNuHAuMQ=/?moveToViewport=-2011,-1551,2838,2499&embedId=903046569317" frameborder="0" scrolling="no" allow="fullscreen; clipboard-read; clipboard-write" allowfullscreen></iframe>`
+`<img width="768" height="432" src="https://miro.com/app/live-embed/uXjVNuHAuMQ=/?moveToViewport=-2011,-1551,2838,2499&embedId=903046569317" frameborder="0" scrolling="no" allow="fullscreen; clipboard-read; clipboard-write" allowfullscreen></img>`
