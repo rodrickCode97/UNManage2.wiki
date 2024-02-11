@@ -1,2 +1,2 @@
 # User Navigation Diagram
-![](file:///var/folders/6b/cp8fxj8924b16kynwpqryy0m0000gn/T/TemporaryItems/NSIRD_screencaptureui_ihtAGa/Screenshot%202024-02-11%20at%204.01.55%E2%80%AFPM.png)
+`<iframe width="768" height="432" src="https://miro.com/app/live-embed/uXjVNuHAuMQ=/?moveToViewport=-2011,-1551,2838,2499&embedId=903046569317" frameborder="0" scrolling="no" allow="fullscreen; clipboard-read; clipboard-write" allowfullscreen></iframe>`
