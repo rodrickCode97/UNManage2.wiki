@@ -4,7 +4,7 @@ Welcome to the UN-Manage wiki!
 ## 1. New account creation, log in, log out, and guest/demo login
 
 * Users can sign up, log in, and log out.
-* Users can use a demo log in to create a Lab, and Barrels within the lab.
+* Users can use a demo log in to create a Lab, and Barrels within the lab(demo-user is part of a specific group to test all features).
 * Users can look through there Vendors 
 * Changes made by the user will not persist without logging in
 * Logged in users are directed to their personal Dashboard.
